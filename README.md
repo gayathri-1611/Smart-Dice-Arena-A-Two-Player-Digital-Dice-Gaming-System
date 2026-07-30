@@ -26,5 +26,3 @@ Technologies Used:
 This project strengthened my understanding of embedded systems, microcontroller programming, hardware interfacing, and real-time application development.
 
 I'm grateful for the opportunity to work on this project and continue improving my skills in embedded and automotive systems.
-
-#EmbeddedSystems #ARM #LPC2129 #EmbeddedC #Microcontroller #Electronics #Engineering #StudentProject #DigitalDice #Automation #Keil #FlashMagic #Automotive #LearningJourney
